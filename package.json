@@ -100,7 +100,7 @@
         },
         "priberry.launchBlockers.command": {
           "type": "string",
-          "default": "npx -y launch-blockers@0.2.3",
+          "default": "npx -y launch-blockers@0.2.4",
           "description": "How to run Launch Blockers. Change it to a local path (for example `node /path/to/launch-blockers/bin/launch-blockers.mjs`) to skip npx."
         },
         "priberry.tare.refreshMinutes": {
