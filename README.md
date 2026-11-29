@@ -7,7 +7,9 @@ Priberry's four free, open-source safety tools for apps and agents built with AI
 - **Crumple:** will my coding agent fall for an attack? Checks your agent setup the way an attacker would.
 - **Tare:** where does my agent's money go? Reads your coding agents' logs on this machine and shows what was avoidable.
 
-All four in one place: https://priberry.com/#tools
+Also from Priberry, outside the editor: **MarkOS**, an AI exec team on your own computer. Free and open source, for Mac, Windows and Linux: https://markos.priberry.com
+
+All five in one place: https://priberry.com/#tools
 
 ## What you get
 
@@ -49,7 +51,7 @@ Links like `vscode://priberry.priberry-vscode/check-site?url=myapp.lovable.app` 
 npm install
 npm test
 npx vsce package
-code --install-extension priberry-vscode-0.2.0.vsix
+code --install-extension priberry-vscode-0.2.1.vsix
 ```
 
 `scripts/integration.sh` installs the packaged .vsix into a throwaway VS Code profile and drives every feature inside real VS Code against `test/fixture/demo-app` (a folder with a planted unpinned MCP server, a prompt injection in CLAUDE.md, a secret named so it ships to the browser and a table without Row Level Security). Set `PRIBERRY_TEST_SITE` to change the site it checks (default https://priberry.com).
@@ -69,11 +71,11 @@ Nothing has been published yet. One-time setup, then two commands per release.
 
 1. Sign in at https://open-vsx.org with the priberry-data GitHub account and sign the Eclipse Foundation publisher agreement (Settings → Profile; needs an Eclipse account linked to that GitHub user).
 2. Settings → Access Tokens → generate a token.
-3. `npx ovsx create-namespace priberry -p <token>` (once), then `npx ovsx publish priberry-vscode-0.2.0.vsix -p <token>`.
+3. `npx ovsx create-namespace priberry -p <token>` (once), then `npx ovsx publish priberry-vscode-0.2.1.vsix -p <token>`.
 4. Claim the namespace (open an issue at https://github.com/EclipseFdn/open-vsx.org with the "namespace claim" template) so it shows as verified.
 
 Store both tokens as GitHub Actions secrets (`VSCE_PAT`, `OVSX_PAT`) if you want releases to publish from CI later.
 
 ## License
 
-Apache-2.0. Launch Blockers: https://greenlit.priberry.com/blockers/ · Greenlit: https://greenlit.priberry.com · Crumple: https://crumple.priberry.com · Tare: https://tare.priberry.com
+Apache-2.0. Launch Blockers: https://greenlit.priberry.com/blockers/ · Greenlit: https://greenlit.priberry.com · Crumple: https://crumple.priberry.com · Tare: https://tare.priberry.com · MarkOS: https://markos.priberry.com

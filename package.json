@@ -1,8 +1,8 @@
 {
   "name": "priberry-vscode",
   "displayName": "Priberry: Launch Blockers, Greenlit, Crumple and Tare",
-  "description": "Priberry's four free safety tools in your editor: Launch Blockers flags what would leak your users' data before you deploy, Greenlit grades your live app, Crumple checks your agent setup, and Tare shows what your AI coding agents cost. Runs on your machine.",
-  "version": "0.2.0",
+  "description": "Launch Blockers, Greenlit, Crumple and Tare in your editor: catch leaks before launch, grade your live app, check your agent setup, see agent spend. Also from Priberry: MarkOS, an AI exec team on your own computer.",
+  "version": "0.2.1",
   "publisher": "priberry",
   "license": "Apache-2.0",
   "icon": "media/icon.png",

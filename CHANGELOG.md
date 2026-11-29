@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.1
+
+- Tools updated: greenlitlab 0.5.1 and launch-blockers 0.2.1 are the new defaults.
+- The listing and README now name all five Priberry tools: Launch Blockers, Greenlit, Crumple and Tare in the editor, and MarkOS, an AI exec team on your own computer.
+
 ## 0.2.0
 
 - All four Priberry tools. New: **Launch Blockers** checks the open folder for what would leak users' data before you deploy; blocking findings land in the Problems panel on their line, each linked to the leak simulator.
