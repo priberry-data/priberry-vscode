@@ -2,7 +2,7 @@
 
 ## 0.2.1
 
-- Tools updated: greenlitlab 0.5.1 and launch-blockers 0.2.1 are the new defaults.
+- Tools updated: tarelab 0.2.5, crumplelab 0.4.2, greenlitlab 0.5.3 and launch-blockers 0.2.3 are the new defaults.
 - The listing and README now name all five Priberry tools: Launch Blockers, Greenlit, Crumple and Tare in the editor, and MarkOS, an AI exec team on your own computer.
 
 ## 0.2.0
