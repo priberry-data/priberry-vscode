@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.2
+
+- The listing and README now name all six Priberry tools: Launch Blockers, Greenlit, Crumple and Tare in the editor, and, outside it, Rolelock (`npx rolelock@0.1.0 ./my-app`) and MarkOS, each with its command.
+
 ## 0.2.1
 
 - Tools updated: tarelab 0.2.5, crumplelab 0.4.2, greenlitlab 0.5.3 and launch-blockers 0.2.4 are the new defaults.

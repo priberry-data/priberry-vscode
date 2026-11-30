@@ -1,8 +1,8 @@
 {
   "name": "priberry-vscode",
   "displayName": "Priberry: Launch Blockers, Greenlit, Crumple and Tare",
-  "description": "Launch Blockers, Greenlit, Crumple and Tare in your editor: catch leaks before launch, grade your live app, check your agent setup, see agent spend. Also from Priberry: MarkOS, an AI exec team on your own computer.",
-  "version": "0.2.1",
+  "description": "Launch Blockers, Greenlit, Crumple and Tare in your editor: catch leaks before launch, grade your live app, check your agent setup, see agent spend. Also from Priberry: Rolelock, which finds Supabase users who can raise their own role, and MarkOS, an AI exec team on your own computer.",
+  "version": "0.2.2",
   "publisher": "priberry",
   "license": "Apache-2.0",
   "icon": "media/icon.png",

@@ -7,9 +7,12 @@ Priberry's four free, open-source safety tools for apps and agents built with AI
 - **Crumple:** will my coding agent fall for an attack? Checks your agent setup the way an attacker would.
 - **Tare:** where does my agent's money go? Reads your coding agents' logs on this machine and shows what was avoidable.
 
-Also from Priberry, outside the editor: **MarkOS**, an AI exec team on your own computer. Free and open source, for Mac, Windows and Linux: https://markos.priberry.com
+Also from Priberry, outside the editor, free and open source:
 
-All five in one place: https://priberry.com/#tools
+- **Rolelock:** can my users raise their own role? Finds two holes in Supabase apps: signed-in users who can raise their own role, and edge functions that use the secret key with an id from the request. `npx rolelock@0.1.0 ./my-app` · https://priberry.com/rolelock/
+- **MarkOS:** who runs marketing, sales and ops while I build? An AI exec team on your own computer, for Mac, Windows and Linux. `git clone https://github.com/priberry-data/markos && cd markos && ./install.sh` · https://markos.priberry.com
+
+All six in one place: https://priberry.com/#tools
 
 ## What you get
 
@@ -78,4 +81,4 @@ Store both tokens as GitHub Actions secrets (`VSCE_PAT`, `OVSX_PAT`) if you want
 
 ## License
 
-Apache-2.0. Launch Blockers: https://greenlit.priberry.com/blockers/ · Greenlit: https://greenlit.priberry.com · Crumple: https://crumple.priberry.com · Tare: https://tare.priberry.com · MarkOS: https://markos.priberry.com
+Apache-2.0. Launch Blockers: https://greenlit.priberry.com/blockers/ · Rolelock: https://github.com/priberry-data/rolelock · Greenlit: https://greenlit.priberry.com · Crumple: https://crumple.priberry.com · Tare: https://tare.priberry.com · MarkOS: https://markos.priberry.com
