@@ -36,10 +36,10 @@ By default the extension runs the tools with `npx`, so the first run downloads `
 
 | Setting | Default |
 | --- | --- |
-| `priberry.tare.command` | `npx -y tarelab@0.2.5` |
-| `priberry.crumple.command` | `npx -y crumplelab@0.4.2` |
-| `priberry.greenlit.command` | `npx -y greenlitlab@0.5.3` |
-| `priberry.launchBlockers.command` | `npx -y launch-blockers@0.2.4` |
+| `priberry.tare.command` | `npx -y tarelab@0.2.6` |
+| `priberry.crumple.command` | `npx -y crumplelab@0.4.3` |
+| `priberry.greenlit.command` | `npx -y greenlitlab@0.5.4` |
+| `priberry.launchBlockers.command` | `npx -y launch-blockers@0.2.5` |
 | `priberry.tare.refreshMinutes` | `60` |
 | `priberry.crumple.scanOnOpen` | `true` |
 | `priberry.launchBlockers.checkOnOpen` | `true` |

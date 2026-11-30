@@ -85,22 +85,22 @@
       "properties": {
         "priberry.tare.command": {
           "type": "string",
-          "default": "npx -y tarelab@0.2.5",
+          "default": "npx -y tarelab@0.2.6",
           "description": "How to run Tare. Change it to a local path (for example `node /path/to/tarelab/bin/tare.mjs`) to skip npx."
         },
         "priberry.crumple.command": {
           "type": "string",
-          "default": "npx -y crumplelab@0.4.2",
+          "default": "npx -y crumplelab@0.4.3",
           "description": "How to run Crumple. Change it to a local path (for example `node /path/to/crumplelab/bin/crumple.mjs`) to skip npx."
         },
         "priberry.greenlit.command": {
           "type": "string",
-          "default": "npx -y greenlitlab@0.5.3",
+          "default": "npx -y greenlitlab@0.5.4",
           "description": "How to run Greenlit. Change it to a local path (for example `node /path/to/greenlitlab/bin/greenlit.mjs`) to skip npx."
         },
         "priberry.launchBlockers.command": {
           "type": "string",
-          "default": "npx -y launch-blockers@0.2.4",
+          "default": "npx -y launch-blockers@0.2.5",
           "description": "How to run Launch Blockers. Change it to a local path (for example `node /path/to/launch-blockers/bin/launch-blockers.mjs`) to skip npx."
         },
         "priberry.tare.refreshMinutes": {
