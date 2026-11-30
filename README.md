@@ -1,6 +1,6 @@
 # Priberry: Launch Blockers, Greenlit, Crumple and Tare
 
-Priberry's four free, open-source safety tools for apps and agents built with AI, inside your editor. Works in VS Code, Cursor, Windsurf, VSCodium and Kiro.
+Four of Priberry's six free, open-source tools for apps and agents built with AI, inside your editor. Works in VS Code, Cursor, Windsurf, VSCodium and Kiro.
 
 - **Launch Blockers:** will my app leak its users' data? Checks your project for the 18 ways AI-built apps have leaked, before you deploy.
 - **Greenlit:** what can a stranger get from my live app? A grade from A to F with a fix prompt for each problem.
