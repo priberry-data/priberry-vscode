@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.3
+
+- Tools updated: greenlitlab 0.6.0 and launch-blockers 0.2.6 are the new defaults. A table name with a hyphen or a space (`"Order-Items"`, `"chat messages"`) is now checked like `order_items`, and a check that couldn't read every file says so instead of showing nothing found.
+
 ## 0.2.2
 
 - The listing and README now name all six Priberry tools: Launch Blockers, Greenlit, Crumple and Tare in the editor, and, outside it, Rolelock (`npx rolelock@0.1.0 ./my-app`) and MarkOS, each with its command.
